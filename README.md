@@ -196,7 +196,7 @@ Currently building my knowledge and practical experience in:
   </a>
 </p>
 
-📧 **Email:** YOUR_EMAIL@example.com
+📧 **Email:** sonali1996edhate@gmail.com
 
 🐙 **GitHub:** [YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
 
