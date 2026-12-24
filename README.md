@@ -129,11 +129,10 @@ Agentic AI & AI Agents
 
 ## 🎓 Education
 
-**[Your Degree]**  
-[College / University]  
-[Year]
+## 🎓 Education
 
----
+**Bachelor of Engineering (B.E.) — Electronics & Telecommunication (E&TC)**  
+**H.S.B.P.V.T. College of Engineering, Kashti, Ahmednagar, Maharashtra**
 
 ## 📜 Certifications
 
