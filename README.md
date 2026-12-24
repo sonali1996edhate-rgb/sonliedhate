@@ -15,13 +15,15 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 Fresher passionate about **Artificial Intelligence, Machine Learning and Data Science**
-- 🤖 Interested in building practical solutions using **Machine Learning, Deep Learning and NLP**
-- 🧠 Exploring **Generative AI, Large Language Models (LLMs), RAG and Agentic AI**
-- 📊 Interested in transforming data into meaningful insights and intelligent applications
-- 🌱 Continuously learning and improving my skills in **AI/ML and software development**
-- 🔍 Passionate about solving real-world problems through data-driven approaches
-- 💡 Interested in opportunities where I can learn, contribute and grow as an **AI Engineer / Data Scientist**
+
+- 💼 **6+ years of professional experience** in the **Life Sciences domain** at **Cognizant Technology Solutions**
+- 🧬 Worked on technical application support projects for **Organon and Novartis**
+- 🤖 Building expertise in **Artificial Intelligence, Machine Learning and Data Science**
+- 🧠 Exploring **Deep Learning, NLP, Generative AI, LLMs, RAG and Agentic AI**
+- 📊 Interested in applying **data-driven approaches and AI solutions** to real-world business and Life Sciences challenges
+- 🌱 Continuously learning and developing skills in **AI/ML, Python and software development**
+- 🔍 Passionate about combining my **Life Sciences domain experience with AI/ML technologies**
+- 🚀 Aspiring to grow into an **AI Engineer / Data Scientist** by leveraging my industry experience and technical skills
 - 📍 India
 
 ---
