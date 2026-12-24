@@ -197,8 +197,9 @@ Currently building my knowledge and practical experience in:
 </p>
 
 📧 **Email:** sonali1996edhate@gmail.com
+   LinkedIn: [Sonali Edhate](https://www.linkedin.com/in/sonali-edhate-255ab6284/)
 
-🐙 **GitHub:** [YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+🐙 **GitHub:** [sonali1996edhate-rgb](https://github.com/YOUR_GITHUB_USERNAME)
 
 ---
 
